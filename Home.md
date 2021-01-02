@@ -7,4 +7,6 @@ The code provided passes the following tests:
     unbalanced: (() (( ))
     unbalanced: ) * () )
     unbalanced: )))****
-    unbalanced ())****
+    unbalanced: ())****
+    balanced: ** () *)
+
